@@ -1,316 +1,242 @@
-\# Sales Performance \& Target Achievement Dashboard
+# Sales Performance & Target Achievement Dashboard
 
+## Project Overview
 
+This project is an interactive sales performance dashboard built in Microsoft Excel to analyze the performance of sales executives across different regions.
 
-An interactive Microsoft Excel dashboard designed to analyze sales performance, target achievement, and sales-executive performance across multiple regions.
+The dashboard uses daily sales data to calculate total sales, target achievement, and the gap between actual performance and the assigned target. Interactive regional controls and multiple dashboard views make it easier to compare sales executives and identify performance differences.
 
+The project was created as a practical exercise in turning raw business data into a reporting dashboard that can be used for performance monitoring.
 
+---
 
-\## Project Overview
+## Business Objective
 
+The main objective of the dashboard is to give sales management a quick view of executive-level and regional performance.
 
+The analysis focuses on:
 
-This project demonstrates the development of an interactive sales analytics dashboard using Microsoft Excel.
+- Sales performance by sales executive
+- Regional sales performance
+- Target achievement
+- Performance gap against assigned targets
+- Comparison of high- and low-performing executives
+- Interactive regional analysis
 
+Instead of reviewing individual daily sales records manually, the dashboard brings the main performance measures together in one place.
 
+---
 
-The dashboard allows users to explore sales performance across different regions and compare individual sales executives based on total sales, target achievement, and distance from target.
+## Key Business Questions
 
+The dashboard is designed to answer questions such as:
 
+- Which sales executives are generating the highest sales?
+- Which executives are closest to their assigned targets?
+- Which executives have the largest gap from their targets?
+- How does sales performance vary across regions?
+- Which executives have the highest Target Hit %?
+- How does actual sales compare with the overall assigned target?
+- How can regional performance be compared quickly?
 
-\## Business Problem
+---
 
+## Dataset & Data Source
 
-
-Sales management needs a simple way to monitor sales-executive performance against assigned targets and compare performance across different regions.
-
-
-
-The dashboard transforms daily sales data into an interactive reporting solution that makes performance comparisons easier to analyze.
-
-
-
-\## Objectives
-
-
-
-\* Analyze sales performance at the sales-executive level.
-
-\* Compare actual sales against the assigned target.
-
-\* Measure Target Hit % for each sales executive.
-
-\* Identify how far executives are from their targets.
-
-\* Compare performance across different regions.
-
-\* Present the analysis through interactive Excel dashboards and visualizations.
-
-
-
-\## Dataset
-
-
-
-The dataset contains sales information for \*\*141 sales executives\*\* across \*\*8 regions\*\*.
-
-
+The project uses a structured sales-performance dataset containing **141 sales executives** across **8 regions**.
 
 Each record contains:
 
+- Employee Code
+- Sales Executive
+- Region
+- Day 1 Sales
+- Day 2 Sales
+- Day 3 Sales
+- Day 4 Sales
+- Day 5 Sales
+- Total Sales
+- Target
+- Target Hit %
+- Away From Target %
 
+The assigned target for each sales executive is **500**.
 
-\* Employee Code
+### Regions Covered
 
-\* Sales Executive
+- Chennai
+- Delhi
+- Mumbai
+- Nagpur
+- Patna
+- Pune
+- Ranchi
+- Surat
 
-\* Region
+The dataset represents a five-day sales period and is used for performance reporting and dashboard analysis.
 
-\* Day 1 Sales
+---
 
-\* Day 2 Sales
+## Dashboard Overview
 
-\* Day 3 Sales
+The dashboard provides an interactive way to explore sales performance across different regions.
 
-\* Day 4 Sales
+### Regional Analysis
 
-\* Day 5 Sales
+Users can select a region using the dashboard controls. The displayed sales executives and performance measures update according to the selected region.
 
-\* Total Sales
+### Sales Performance Analysis
 
-\* Target
+The dashboard includes:
 
-\* Target Hit %
+- Total Sales by Sales Executive
+- Target Hit % analysis
+- Away From Target % analysis
+- Executive-level performance comparison
+- Regional performance analysis
 
-\* Away From Target %
+### Dashboard Views
 
+The workbook contains multiple dashboard views, allowing the same sales data to be examined from different performance perspectives.
 
+### Visualizations
 
-The target assigned to each sales executive is \*\*500\*\*.
+The dashboard uses:
 
+- Horizontal bar charts for sales comparison
+- Pie charts for target achievement distribution
+- Line charts for Away From Target % comparison
 
+---
 
-\## Dashboard Features
+## Key Performance Metrics
 
+| Metric | Value |
+|---|---:|
+| Sales Executives | 141 |
+| Regions | 8 |
+| Target per Executive | 500 |
+| Total Sales | 38,945 |
+| Total Target | 70,500 |
+| Overall Target Achievement | 55.24% |
 
+---
 
-\### Regional Analysis
+## Key Insights
 
+- Total recorded sales are **38,945** against a combined target of **70,500**.
+- Overall target achievement is approximately **55.24%**.
+- **Nagpur** recorded the highest regional sales total in the dataset.
+- **Jagdish Chandra** recorded the highest individual sales figure at **389**.
+- Jagdish Chandra achieved a **77.8% Target Hit %**.
+- The dashboard makes it easier to identify executives performing relatively well and those with larger gaps from their assigned targets.
+- Regional filtering allows performance to be compared without manually reviewing the underlying sales records.
 
+---
 
-Interactive regional controls allow users to examine sales performance across:
-
-
-
-\* Chennai
-
-\* Delhi
-
-\* Mumbai
-
-\* Nagpur
-
-\* Patna
-
-\* Pune
-
-\* Ranchi
-
-\* Surat
-
-
-
-\### Sales Performance Analysis
-
-
-
-The dashboard provides:
-
-
-
-\* Total Sales by Sales Executive
-
-\* Target Hit % analysis
-
-\* Away From Target % analysis
-
-\* Executive-level performance comparisons
-
-\* Regional performance analysis
-
-
-
-\### Visualizations
-
-
-
-The dashboard uses multiple Excel visualizations, including:
-
-
-
-\* Bar Chart
-
-\* Pie Chart
-
-\* Line Chart
-
-
-
-\### Interactive Reporting
-
-
-
-The workbook includes interactive dashboard controls and multiple dashboard views to allow users to explore the sales data from different perspectives.
-
-
-
-\## Key Findings
-
-
-
-\* Total recorded sales are \*\*38,945\*\* against a combined target of \*\*70,500\*\*.
-
-\* Overall target achievement is approximately \*\*55.24%\*\*.
-
-\* \*\*Nagpur\*\* recorded the highest regional sales total in the dataset.
-
-\* \*\*Jagdish Chandra\*\* is the highest individual performer by total sales, with \*\*389\*\* sales and a \*\*77.8%\*\* target-hit rate.
-
-\* The dashboard can be used to identify executives with relatively high achievement as well as those further away from their assigned targets.
-
-
-
-\## Excel Skills Demonstrated
-
-
+## Excel Skills Demonstrated
 
 This project demonstrates practical skills in:
 
+- Dashboard Development
+- Data Analysis
+- Data Visualization
+- PivotTables
+- PivotCharts
+- Interactive Dashboard Controls
+- KPI Analysis
+- Target Achievement Analysis
+- Percentage Calculations
+- Performance Comparison
+- Business Reporting
+- VBA-enabled Excel Workbooks
 
+---
 
-\* Microsoft Excel
+## Technical Implementation
 
-\* Dashboard Development
-
-\* Data Visualization
-
-\* PivotTables
-
-\* PivotCharts
-
-\* Interactive Dashboard Controls
-
-\* KPI Analysis
-
-\* Performance Analysis
-
-\* Percentage Calculations
-
-\* Business Reporting
-
-\* VBA-enabled Excel Workbooks
-
-
-
-\## Project Screenshots
-
-
-
-\### Main Dashboard
-
-
-
-!\[Main Dashboard](Screenshots/dashboard.png)
-
-
-
-\### Regional Dashboard View
-
-
-
-!\[Regional Dashboard](Screenshots/dashboard\_mumbai.png)
-
-
-
-\### Raw Data
-
-
-
-!\[Raw Data](Screenshots/raw\_data.png)
-
-
-
-\## Project Structure
-
-
+The dashboard follows a straightforward reporting workflow:
 
 ```text
-
-Excel-Sales-Performance-Dashboard/
-
-│
-
-├── Documentation/
-
-│   └── Project\_Documentation.pdf
-
-│
-
-├── Excel/
-
-│   └── Sales\_Performance\_Dashboard.xlsm
-
-│
-
-├── Screenshots/
-
-│   ├── dashboard.png
-
-│   ├── dashboard\_mumbai.png
-
-│   └── raw\_data.png
-
-│
-
-└── README.md
-
+Raw Sales Data
+      ↓
+Data Preparation
+      ↓
+Calculated Performance Metrics
+      ↓
+PivotTable / PivotChart Analysis
+      ↓
+Interactive Dashboard Controls
+      ↓
+Visual Performance Reporting
 ```
 
 
+The main calculated measures used in the dashboard are:
 
-\## Tools \& Technologies
+* Total Sales
+* Target Hit %
+* Away From Target %
 
+These measures are used to compare individual sales executives and present regional performance through tables and charts.
+---
+## Dashboard Screenshots
 
+### Main Dashboard
 
-\*\*Microsoft Excel\*\*
+![Main Dashboard](./Screenshots/dashboard.png)
 
+### Regional Dashboard View
 
+![Regional Dashboard](./Screenshots/dashboard_mumbai.png)
 
-Key Excel capabilities used:
+### Raw Data
 
+![Raw Data](./Screenshots/raw_data.png)
 
+---
 
-`PivotTables` `PivotCharts` `Dashboard Controls` `Data Visualization` `KPI Analysis` `VBA` `Business Reporting`
+## Project Structure
 
+```text
+Excel-Sales-Performance-Dashboard/
+│
+├── Documentation/
+│   └── Project_Documentation.pdf
+│
+├── Excel/
+│   └── Sales_Performance_Dashboard.xlsm
+│
+├── Screenshots/
+│   ├── dashboard.png
+│   ├── dashboard_mumbai.png
+│   └── raw_data.png
+│
+└── README.md
+```
 
+---
 
-\## Project Limitations
+## Tools & Technologies
 
+**Microsoft Excel**
 
+Key Excel features used:
 
-The analysis is based on a five-day sales period and a fixed target of 500 per sales executive. Therefore, the dashboard represents a short-period sales-performance analysis rather than a long-term forecasting or predictive model.
+`PivotTables` `PivotCharts` `VBA` `Dashboard Controls` `Data Visualization` `KPI Analysis` `Business Reporting`
 
+---
 
+## Project Limitations
 
-\## Portfolio Value
+The analysis is based on a five-day sales period and a fixed target of 500 per sales executive.
 
+Therefore, the dashboard is intended for short-period performance reporting. It is not designed as a long-term sales forecasting or predictive analytics model.
 
+---
 
-This project demonstrates the ability to transform structured sales data into an interactive business reporting solution using Microsoft Excel.
+## Portfolio Value
 
+This project demonstrates how Microsoft Excel can be used to move from raw business data to an interactive reporting dashboard.
 
-
-It focuses on data organization, KPI analysis, comparative performance analysis, interactive reporting, and visual communication of business information.
-
-
-
+The project covers data preparation, KPI calculations, performance comparison, regional analysis, dashboard design, and visual reporting in a single workflow.
